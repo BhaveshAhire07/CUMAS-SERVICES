@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers | CUMAS Services</title>
+    <meta name="description"
+        content="Join the CUMAS Services team. We are looking for passionate innovators in AI, software development, and digital marketing.">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- TS Particles -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles-slim@2.0.6/tsparticles.slim.bundle.min.js"></script>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            // NOTE: Replace 'YOUR_PUBLIC_KEY' with your actual EmailJS Public Key
+            emailjs.init("YOUR_PUBLIC_KEY");
+        })();
+    </script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header
+        style="background: rgba(5, 5, 5, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid var(--glass-border);">
+        <div class="container">
+            <a href="index.html" class="logo"
+                style="text-decoration: none; display: flex; align-items: center; gap: 12px;">
+                <div style="display: flex; align-items: center; gap: 5px;">
+                    <span
+                        style="font-family: 'Inter', sans-serif; font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: -0.02em;">CUMAS</span>
+                    <span
+                        style="font-family: 'Inter', sans-serif; font-size: 1.5rem; font-weight: 300; color: #a1a1aa; letter-spacing: 0.05em;">SERVICES</span>
+                </div>
+            </a>
+            <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+            <nav class="nav-links">
+                <div class="nav-item dropdown">
+                    <a href="services.html" class="dropdown-trigger">Services <i class="fas fa-chevron-down"
+                            style="font-size: 0.7em; margin-left: 5px;"></i></a>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-columns">
+                            <!-- Column 1 -->
+                            <div class="dropdown-col">
+                                <h4 class="dropdown-header">Core Solutions</h4>
+                                <a href="services.html#ai" class="dropdown-item">
+                                    <i class="fas fa-robot"></i>
+                                    <div>
+                                        <span class="d-title">AI Automations</span>
+                                        <span class="d-desc">Self-learning smart systems</span>
+                                    </div>
+                                </a>
+                                <a href="services.html#marketing" class="dropdown-item">
+                                    <i class="fas fa-chart-line"></i>
+                                    <div>
+                                        <span class="d-title">Digital Marketing</span>
+                                        <span class="d-desc">AI-driven growth engines</span>
+                                    </div>
+                                </a>
+                                <a href="services.html#marketing" class="dropdown-item">
+                                    <i class="fas fa-search"></i>
+                                    <div>
+                                        <span class="d-title">SEO & GEO</span>
+                                        <span class="d-desc">Generative Engine Optimization</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <!-- Column 2 -->
+                            <div class="dropdown-col">
+                                <h4 class="dropdown-header">Development</h4>
+                                <a href="services.html#software" class="dropdown-item">
+                                    <i class="fas fa-globe"></i>
+                                    <div>
+                                        <span class="d-title">Website Development</span>
+                                        <span class="d-desc">AI-powered websites</span>
+                                    </div>
+                                </a>
+                                <a href="services.html#software" class="dropdown-item">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <div>
+                                        <span class="d-title">Mobile App Development</span>
+                                        <span class="d-desc">Intelligent mobile experiences</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="process.html">Process</a>
+                <a href="work.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="questions.html">Questions</a>
+                <a href="#contact" class="btn btn-primary">Free AI Consultation</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Careers Section -->
+    <section class="section-padding" style="padding-top: 150px; min-height: 80vh;">
+        <div class="container">
+            <h2 class="section-title animate-fade-up">Join Our Team</h2>
+            <p class="section-subtitle animate-fade-up">We're always looking for talent. If you don't see a role that
+                fits, reach out anyway.</p>
+
+            <div class="careers-grid animate-fade-up" style="display: grid; gap: 30px; margin-top: 50px;">
+
+                <!-- Job Card -->
+                <div class="service-card" style="text-align: left; align-items: flex-start;">
+                    <div style="width: 100%;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                            <h3 style="margin: 0; font-size: 1.5rem;">Senior Remote React Developer</h3>
+                            <span
+                                style="background: rgba(255,255,255,0.1); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem;">Remote</span>
+                        </div>
+                        <p style="margin-bottom: 20px;">We need a frontend expert to build high-performance web
+                            applications using React, Next.js, and Tailwind CSS.</p>
+                        <a href="#" class="btn btn-secondary apply-btn" data-job="Senior Remote React Developer"
+                            style="font-size: 0.9rem;">Apply Now</a>
+                    </div>
+                </div>
+
+                <!-- Job Card -->
+                <div class="service-card" style="text-align: left; align-items: flex-start;">
+                    <div style="width: 100%;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                            <h3 style="margin: 0; font-size: 1.5rem;">AI Automation Specialist</h3>
+                            <span
+                                style="background: rgba(255,255,255,0.1); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem;">Remote</span>
+                        </div>
+                        <p style="margin-bottom: 20px;">Design and implement custom AI agents and workflow automations
+                            using OpenAI API and Python.</p>
+                        <a href="#" class="btn btn-secondary apply-btn" data-job="AI Automation Specialist"
+                            style="font-size: 0.9rem;">Apply Now</a>
+                    </div>
+                </div>
+
+                <!-- Job Card -->
+                <div class="service-card" style="text-align: left; align-items: flex-start;">
+                    <div style="width: 100%;">
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                            <h3 style="margin: 0; font-size: 1.5rem;">Sales Development Rep</h3>
+                            <span
+                                style="background: rgba(255,255,255,0.1); padding: 5px 12px; border-radius: 20px; font-size: 0.8rem;">Commission</span>
+                        </div>
+                        <p style="margin-bottom: 20px;">Drive growth by identifying and engaging with potential clients
+                            who need digital transformation.</p>
+                        <a href="#" class="btn btn-secondary apply-btn" data-job="Sales Development Rep"
+                            style="font-size: 0.9rem;">Apply Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 20px;">
+                        <a href="index.html"
+                            style="text-decoration: none; display: flex; align-items: center; gap: 12px;">
+                            <div>
+                                <div style="display: flex; align-items: center; gap: 5px;">
+                                    <span
+                                        style="font-family: 'Inter', sans-serif; font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: -0.02em;">CUMAS</span>
+                                    <span
+                                        style="font-family: 'Inter', sans-serif; font-size: 1.5rem; font-weight: 300; color: #a1a1aa; letter-spacing: 0.05em;">SERVICES</span>
+                                </div>
+                                <div
+                                    style="font-size: 0.75rem; color: #6b7280; letter-spacing: 0.1em; text-transform: uppercase; margin-top: 2px;">
+                                    Software • Marketing • Intelligence</div>
+                            </div>
+                        </a>
+                    </div>
+                    <p>Your partner in digital evolution. We design, build, and grow brands for the modern world.
+                    </p>
+                    <div style="margin-top: 20px; font-size: 0.85rem; color: var(--text-muted); opacity: 0.6;">
+                        Remote-first • Serving globally<br>
+                        Secure • Scalable • Performance-focused
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#ai">AI & Automations</a></li>
+                        <li><a href="services.html#software">Web & App Development</a></li>
+                        <li><a href="services.html#marketing">SEO & GEO Solutions</a></li>
+                        <li><a href="services.html#marketing">Digital Marketing</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="mailto:cumas.servies@gmail.com">cumas.servies@gmail.com</a></li>
+                        <li><a href="tel:+918329836362">+91 83298 36362</a></li>
+                        <li><a href="tel:+918698046613">+91 86980 46613</a></li>
+                        <li style="margin-top: 20px;">
+                            <a href="#"><i class="fab fa-twitter"
+                                    style="font-size: 1.2rem; margin-right: 15px;"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"
+                                    style="font-size: 1.2rem; margin-right: 15px;"></i></a>
+                            <a href="#"><i class="fab fa-instagram" style="font-size: 1.2rem;"></i></a>
+                        </li>
+                        <li style="margin-top: 10px; font-size: 0.8rem; opacity: 0.7;">
+                            We respond within 24 hours
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 CUMAS Services. All rights reserved.</p>
+                <div style="display: flex; gap: 20px;">
+                    <a href="terms.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close"><i class="fas fa-times"></i></button>
+
+            <div class="modal-grid">
+                <!-- Left Column: Form -->
+                <div class="modal-form-col">
+                    <h2 style="margin-bottom: 25px;">Send us a message</h2>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Company Name">
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option value="" disabled selected>Preferred Service</option>
+                                <option value="AI">AI & Automations</option>
+                                <option value="Web">Website Development</option>
+                                <option value="App">Mobile App</option>
+                                <option value="Marketing">Digital Marketing / SEO</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell us about your project..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary"
+                            style="width: 100%; justify-content: center;">Submit Inquiry</button>
+                    </form>
+                </div>
+
+                <!-- Right Column: Info Cards -->
+                <div class="modal-info-col">
+                    <!-- Email -->
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>cumas.servies@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <!-- Call -->
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 83298 36362</p>
+                            <p>+91 86980 46613</p>
+                        </div>
+                    </div>
+
+                    <!-- Visit -->
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>DHULE, Maharashtra, India</p>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div
+                        style="margin-top: 20px; border-radius: 12px; overflow: hidden; border: 1px solid var(--glass-border);">
+                        <iframe width="100%" height="200" style="border:0;" loading="lazy" allowfullscreen
+                            src="https://maps.google.com/maps?q=Dhule,Maharashtra,India&t=&z=13&ie=UTF8&iwloc=&output=embed">
+                        </iframe>
+                    </div>
+
+                    <!-- WhatsApp -->
+                    <div class="info-card whatsapp-card">
+                        <div class="info-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>Chat with our Team instantly</p>
+                            <a href="https://wa.me/918329836362" class="btn-whatsapp-sm">Talk to Expert</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Modal -->
+    <div id="application-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close app-modal-close"><i class="fas fa-times"></i></button>
+
+            <div class="modal-grid">
+                <!-- Left Column: Form -->
+                <div class="modal-form-col">
+                    <h2 style="margin-bottom: 25px;">Join the Team</h2>
+                    <p style="margin-bottom: 20px; font-size: 0.9rem; color: var(--text-muted);">Applying for: <strong
+                            id="modal-job-title" style="color: var(--accent-primary);">General Application</strong></p>
+                    <form class="application-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <input type="url" placeholder="Portfolio / LinkedIn URL" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Why are you a good fit? (Cover Letter)" rows="4" required></textarea>
+                        </div>
+                        <input type="hidden" id="app-hidden-position" value="">
+                        <button type="submit" class="btn btn-primary"
+                            style="width: 100%; justify-content: center;">Submit Application</button>
+                    </form>
+                </div>
+
+                <!-- Right Column: Info Cards -->
+                <div class="modal-info-col">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-briefcase"></i></div>
+                        <div>
+                            <h4>Remote First</h4>
+                            <p>Work from anywhere.</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-rocket"></i></div>
+                        <div>
+                            <h4>High Impact</h4>
+                            <p>Build things that matter.</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-check-circle"></i></div>
+                        <div>
+                            <h4>Fast Process</h4>
+                            <p>Feedback within 48 hours.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
